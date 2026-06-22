@@ -1,0 +1,22 @@
+.load-more {
+  display: none;
+  margin: 32px auto 0;
+  font: inherit;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #4e75ff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 24px;
+  cursor: pointer;
+  transition: background-color 250ms ease;
+}
+
+.load-more.is-visible {
+  display: block;
+}
+
+.load-more:hover,
+.load-more:focus {
+  background-color: #6b8cff;
+}

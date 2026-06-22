@@ -1,0 +1,45 @@
+.form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 32px;
+}
+
+.form label {
+  display: block;
+  width: 272px;
+}
+
+.form input[type='text'] {
+  width: 100%;
+  font: inherit;
+  padding: 8px 16px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  outline: none;
+  color: #2e2f42;
+  transition: border-color 250ms ease;
+}
+
+.form input[type='text']:hover,
+.form input[type='text']:focus {
+  border-color: #000000;
+}
+
+.form button {
+  font: inherit;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #4e75ff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 24px;
+  cursor: pointer;
+  transition: background-color 250ms ease;
+}
+
+.form button:hover,
+.form button:focus {
+  background-color: #6b8cff;
+}
